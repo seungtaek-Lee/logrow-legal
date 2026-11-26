@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f9f8f5">
+  <meta name="description" content="할 일마다 프로젝트를 지정하고, 한 주 동안 마친 일과 메모를 프로젝트별로 돌아보세요.">
+  <title>logrow — 할 일과 업무 기록</title>
+  <link rel="icon" href="assets/icon.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <a class="skip" href="#main">본문으로 바로가기</a>
+  <header class="mast page-width">
+    <a class="wordmark" href="#top" aria-label="logrow 첫 화면">logrow</a>
+    <nav aria-label="주요 메뉴">
+      <a href="#screens">앱 둘러보기</a>
+      <a href="#release">이용 요금</a>
+      <a class="support-nav" href="https://seungtaek-lee.github.io/logrow-legal/support">고객지원</a>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="hero page-width" aria-labelledby="hero-title">
+      <div class="hero-copy">
+        <p class="status"><span aria-hidden="true"></span>출시 준비 중</p>
+        <h1 id="hero-title">이 프로젝트,<br><em>어디까지 했더라?</em></h1>
+        <p class="intro">할 일을 적을 때 프로젝트를 고르세요.<br class="wide-break"> 주간 회고를 열면 마친 일과 메모가 프로젝트별로 모여 있어요.</p>
+        <a class="primary" href="#screens">앱 화면 둘러보기</a>
+      </div>
+      <figure class="hero-art" aria-label="logrow의 iPhone 오늘 및 주간 회고 화면">
+        <div class="plot-grid" aria-hidden="true"></div>
+        <div class="hero-phone hero-week"><img src="assets/ios-weekly.webp" width="720" height="1565" alt="주간 회고에 완료한 업무 4개와 업무 기록 시간이 표시된 예시"></div>
+        <div class="hero-phone hero-day"><img src="assets/ios-today.webp" width="720" height="1565" fetchpriority="high" alt="오늘 화면에 시간대별 할 일과 완료한 업무가 나온 예시"></div>
+      </figure>
+    </section>
+
+    <section class="tour" id="screens" aria-labelledby="screen-title">
+      <div class="page-width">
+        <h2 id="screen-title">할 일부터 주간 회고까지</h2>
+        <p class="section-intro">오늘은 여러 프로젝트의 일을 함께 보고, 주간 회고에서는 프로젝트별로 살펴보세요.</p>
+        <fieldset class="explorer">
+          <legend class="sr-only">보고 싶은 앱 화면</legend>
+          <input class="choice sr-only" type="radio" id="today" name="view" aria-labelledby="today-label" checked>
+          <input class="choice sr-only" type="radio" id="month" name="view" aria-labelledby="month-label">
+          <input class="choice sr-only" type="radio" id="projects" name="view" aria-labelledby="projects-label">
+          <input class="choice sr-only" type="radio" id="weekly" name="view" aria-labelledby="weekly-label">
+          <div class="features">
+            <label for="today"><strong id="today-label">오늘 할 일</strong><span>업무 아래의 프로젝트 이름을 확인하세요. 오늘 남은 일과 마친 일을 한 화면에서 볼 수 있어요.</span></label>
+            <label for="month"><strong id="month-label">월간 일정</strong><span>일이 잡힌 날과 다가올 마감을 달력에서 확인합니다. 날짜를 고르면 그날의 업무가 보입니다.</span></label>
+            <label for="projects"><strong id="projects-label">목표와 프로젝트</strong><span>관련 업무를 프로젝트로 묶고 연간 목표에 연결합니다. 오늘 한 일이 어느 목표에 속하는지 살펴봅니다.</span></label>
+            <label for="weekly"><strong id="weekly-label">주간 회고</strong><span>이번 주에 마친 일과 남긴 메모를 프로젝트별로 읽습니다. 이전 주로 이동해 지난 기록도 돌아봅니다.</span></label>
+          </div>
+          <div class="preview">
+            <figure class="panel today"><figcaption>오늘 할 일<span>시간대별 업무와 해낸 일을 한 화면에서 확인합니다.</span></figcaption><a href="assets/android-today.webp" target="_blank" rel="noopener" aria-label="오늘 할 일 화면 크게 보기, 새 탭"><img src="assets/android-today.webp" width="720" height="1280" loading="lazy" alt="오늘 업무를 오전, 오후, 해낸 일로 나눈 예시"><span>크게 보기</span></a></figure>
+            <figure class="panel month"><figcaption>월간 일정<span>날짜를 고르면 그날 예정된 업무가 보입니다.</span></figcaption><a href="assets/android-month.webp" target="_blank" rel="noopener" aria-label="월간 일정 화면 크게 보기, 새 탭"><img src="assets/android-month.webp" width="720" height="1280" loading="lazy" alt="11월 달력의 날짜별 업무와 마감을 표시한 예시"><span>크게 보기</span></a></figure>
+            <figure class="panel projects"><figcaption>목표와 프로젝트<span>프로젝트별 진행률과 마감일을 확인합니다.</span></figcaption><a href="assets/android-projects.webp" target="_blank" rel="noopener" aria-label="목표와 프로젝트 화면 크게 보기, 새 탭"><img src="assets/android-projects.webp" width="720" height="1280" loading="lazy" alt="겨울호 편집, 웹사이트 개편, 독자 인터뷰 프로젝트와 진행률"><span>크게 보기</span></a></figure>
+            <figure class="panel weekly"><figcaption>주간 회고<span>이번 주에 마친 업무와 메모를 프로젝트별로 돌아봅니다.</span></figcaption><a href="assets/android-weekly.webp" target="_blank" rel="noopener" aria-label="주간 회고 화면 크게 보기, 새 탭"><img src="assets/android-weekly.webp" width="720" height="1280" loading="lazy" alt="완료한 업무 네 개와 프로젝트별 메모를 모은 주간 회고"><span>크게 보기</span></a></figure>
+          </div>
+        </fieldset>
+      </div>
+    </section>
+
+    <section class="release page-width" id="release" aria-labelledby="release-title">
+      <div class="price-copy"><h2 id="release-title">첫 한 달 무료</h2><p>계정으로 한 달 동안 써보고 구독을 선택하세요. 직접 선택하기 전에는 결제되지 않습니다.</p><dl class="plans"><div><dt>월간</dt><dd>3,900원 <small>/ 월</small></dd></div><div><dt>연간</dt><dd>39,000원 <small>/ 년</small></dd></div></dl><p class="plan-detail">연간은 10개월 가격으로 12개월 이용합니다. 월간 12회 결제보다 두 달치 요금(7,800원)을 아낄 수 있어요. 체험 후에는 새 업무 작성·편집과 기기 간 동기화에 구독이 필요합니다. 기기에 저장된 기록은 계속 읽고 내보낼 수 있습니다.</p><a class="text-link" href="https://seungtaek-lee.github.io/logrow-legal/support">logrow 지원 페이지</a></div>
+      <img class="strokes" src="assets/brand-strokes.png" width="260" height="172" loading="lazy" alt="">
+    </section>
+  </main>
+  <footer><div class="page-width footer-inner">
+    <div class="signature"><a class="wordmark" href="#top" aria-label="logrow 첫 화면">logrow</a><span>© Mindmover</span></div>
+    <nav aria-label="사이트 정보"><a href="https://seungtaek-lee.github.io/logrow-legal/privacy">개인정보처리방침</a><a href="https://seungtaek-lee.github.io/logrow-legal/support">고객지원</a></nav>
+  </div></footer>
+</body>
+</html>
