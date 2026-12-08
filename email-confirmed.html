@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>이메일 확인 · logrow</title>
+<style>
+*{box-sizing:border-box} body{margin:0;min-height:100svh;display:grid;place-items:center;background:#fafbf9;color:#202820;font:17px/1.65 -apple-system,BlinkMacSystemFont,"Apple SD Gothic Neo",sans-serif}main{width:min(100%,32rem);padding:30px}.brand{color:#486a46;font-weight:750;letter-spacing:-.05em}h1{font-size:clamp(25px,6vw,34px);line-height:1.28;letter-spacing:-.055em;margin:26px 0 12px}p{margin:0;color:#475247;word-break:keep-all}
+</style>
+</head>
+<body><main><span class="brand">logrow</span><h1 id="title">이메일 확인</h1><p id="message">가입할 때 받은 메일에서 이메일 확인 버튼을 눌러 주세요.</p></main>
+<script>
+const query = new URLSearchParams(location.search);
+const fragment = new URLSearchParams(location.hash.slice(1));
+history.replaceState(null, '', location.pathname);
+const failed = [query, fragment].some(params => params.has('error') || params.has('error_code'));
+const verified = [query, fragment].some(params => params.has('code') || params.has('access_token'));
+if (failed || verified) {
+  document.getElementById('title').textContent = failed ? '확인 링크를 사용할 수 없어요' : '이메일 확인이 끝났어요';
+  document.getElementById('message').textContent = failed ? '이미 확인한 링크라면 logrow 앱에서 로그인해 보세요. 아직 확인하지 않았다면 가장 최근에 받은 메일을 열어 주세요.' : 'logrow 앱으로 돌아가 가입한 이메일과 비밀번호로 로그인해 주세요.';
+}
+</script></body></html>
